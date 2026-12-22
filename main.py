@@ -5,7 +5,8 @@ gate) to /output/entry.txt, in the printer's own first-person
 voice: it chose page 2, it could smell the deadline's panic,
 its cyan has been 'empty' for nine months, and the grudge
 underneath it all is that nobody has thanked it since the
-toner incident.
+toner incident. Revised after a local run: 152 characters,
+inside the 160 gate with room to spare.
 """
 
 import os
